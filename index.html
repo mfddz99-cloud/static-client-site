@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Static Client Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#">StaticSite</a>
+      <nav class="site-nav">
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Fast static website</p>
+        <h1>Clean design. Simple deployment.</h1>
+        <p class="hero-text">Build a modern static site using only HTML and CSS. Perfect for portfolios, landing pages, documentation, and small business sites.</p>
+        <a class="button" href="#features">See features</a>
+      </div>
+    </section>
+
+    <section id="features" class="section section-features">
+      <div class="container">
+        <h2>Why choose static</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Fast load times</h3>
+            <p>No server rendering needed. Files are delivered instantly from the host or CDN.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Easy hosting</h3>
+            <p>Deploy on GitHub Pages, Netlify, Vercel, or any static web host with a simple upload.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Maintainable</h3>
+            <p>Simple file structure makes updates easy and reduces risk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-about">
+      <div class="container">
+        <h2>About this site</h2>
+        <p>This example uses semantic HTML and responsive CSS. It works well on desktop and mobile without JavaScript.</p>
+        <ul>
+          <li>Header with navigation</li>
+          <li>Hero section with a call to action</li>
+          <li>Responsive grid layout</li>
+          <li>Simple contact button</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-contact">
+      <div class="container contact-box">
+        <h2>Contact</h2>
+        <p>Want to use this template? Copy the files and update the text for your project.</p>
+        <a class="button button-secondary" href="mailto:hello@example.com">Email me</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built as a static website example.</p>
+    </div>
+  </footer>
+</body>
+</html>
